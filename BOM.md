@@ -1,17 +1,22 @@
 # BOM / Parts list
 
 | Value | # | Package | Mouser # | Alternate | Note | 
+| ---: | ---: | --- |  --- |  --- |  --- |
 | BAT54S  | 1 | SOT-23 | 512-BAT54S |  | 30V 200mA | 
 | 6N137 | 1 | DIP-8 | 859-6N137 |  |  | 
 | TL074 | 3 | SOIC-14 | 595-TL074IDR |  | Op Amps | 
 | MB1S | 1 | SOIC-4 | 512-MB1S |  | Bridge Rectifiers 0.5A | 
 
+| Value | # | Package | Mouser # | Alternate | Note | 
+| ---: | ---: | --- |  --- |  --- |  --- |
 | 220R | 1 | 0805 SMD  | 71-CRCW0805-220-E3 | 603-RC0805FR-07220RL | 1% | 
 | 16.9K | 3 | 0805 SMD  | 660-RK73H2ATTD1692F |  | 1% | 
 | 20K | 9 | 0805 SMD  | 660-RK73H2ATTD2002F | 603-RC0805FR-0720KL | 1% | 
 | 10K | 25 | 0805 SMD  | 603-RC0805FR-0710KL |  | 1% | 
 | 1K | 12 | 0805 SMD  | 603-RC0805FR-071KL |  | 1% | 
 
+| Value | # | Package | Mouser # | Alternate | Note | 
+| ---: | ---: | --- |  --- |  --- |  --- |
 | 470pF | 12 | 0805 SMD  | 581-0805YA471KAT2A |  | 16V C0G 10%  | 
 | 10nF / 0.01uF | 11 | 0805 SMD  | 81-GRM40X103K50D |  | 50volts X7R 10% | 
 | 100nF / 0.1uF | 7 | 0805 SMD  | 81-GRM40X104K50L |  | 50volts X7R 10% | 
