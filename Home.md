@@ -1,3 +1,5 @@
+# Dodeca
+
 Dodeca is a DIY Open Hardware, Open Source, Teensy based extensible platform for converting MIDI into usable signals for Eurorack modular. It's code can customized to fit a variety of needs and devices.
 
 We named this platform ‘Dodeca’ - a greek word meaning 12 referring to the 12 outputs.
