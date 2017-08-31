@@ -1,6 +1,4 @@
 
-# DOCDECA BOM
-
 ### ICs:
 | Value | # | Package | Mouser # | Alternate | Note | 
 | ---: | ---: | --- |  --- |  --- |  --- |
