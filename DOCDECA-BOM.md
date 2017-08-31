@@ -22,7 +22,7 @@
 | 470pF | 12 | 0805 SMD  | 581-0805YA471KAT2A |  | 0805 16V C0G 10%  | 
 | 10nF / 0.01uF | 11 | 0805 SMD  | 81-GRM40X103K50D |  | 0805 50volts X7R 10% | 
 | 100nF / 0.1uF | 7 | 0805 SMD  | 81-GRM40X104K50L |  | 0805 50volts X7R 10% | 
-| 10uF Electrolytic | 5 | Radial | 80-EXV106M025A9BAA |  | SMD 25V 20% | 
+| 10uF Electrolytic | 5 | SMD | 80-EXV106M025A9BAA |  | SMD 25V 20% | 
 
 ### Through Hole:
 | Value | # | Package | Mouser # | Alternate | Note | 
