@@ -1,6 +1,7 @@
 
 # DOCDECA BOM
 
+### ICs:
 | Value | # | Package | Mouser # | Alternate | Note | 
 | ---: | ---: | --- |  --- |  --- |  --- |
 | BAT54S  | 1 | SOT-23 | 512-BAT54S |  | 30V 200mA | 
