@@ -1,4 +1,4 @@
-# Power Bus Tests
+## Power Bus Tests
 
 Before you put the teensy back in, its a good idea to do some basic power bus tests, the tab of the 7805 regulator is at ground, and a handy place to measure from. check the continuity of the “+” pin of the rectifier to pin 4 of each TL074 check the continuity of the “-” pin of the rectifier to pin 11 of each TL074 make sure there is no continuity between + and ground, - and ground. (if you use a meter with continuity beeper, it may beep briefy as the capacitors charge)power up and check that there is + approximately +11.4v on the + side of the rectifier output. -11.4v on the negative side. (careful you dont short those 2 pins while measuring) 5v on the output of the regulator, (bottom pin when viewed as the resistor and capacitor diagrams above)
 
