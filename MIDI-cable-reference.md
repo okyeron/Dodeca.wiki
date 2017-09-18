@@ -5,4 +5,4 @@ The stereo MIDI cable is  wired Arturia, Novation style:
 * 2 - Sleeve 
 * 5 - Ring 
 
-![midi pins](www.okyeron.com/midi.jpeg)
+![midi pins](http://www.okyeron.com/midi.jpeg)
