@@ -39,6 +39,7 @@
 | LM7805 | 1 | TO-220-3 | 512-LM7805CT |  | 1A Pos Vol Reg | 
 | Teensy | 1 |  |  |  |  | 
 | Thonkiconn Jacks (PJ301M-12) | 12 |  |  |  |  | 
+| Stereo jack | 1 |  | 161-3402-E |  | Phone Connectors PHONE 3.5MM STEREO | 
 
 ### Headers:
 | Value | # | Package | Mouser # | Alternate | Note | 
