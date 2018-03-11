@@ -37,7 +37,7 @@
 | 1N4148 | 1 | SOD-323-2 | 78-1N4148WS-E3-08 |  | 100 Volt 350mA | 
 | LM7805 | 1 | TO-220-3 | 512-LM7805CT |  | 1A Pos Vol Reg | 
 | Teensy | 1 |  |  |  | [Oshpark store](https://store.oshpark.com/products/teensy-3-1) | 
-| Thonkiconn Jacks (PJ301M-12) | 12 |  |  |  | [Erthenvar](https://erthenvar.myshopify.com/collections/accessories/products/3-5mm-inline-jacks) | 
+| Thonkiconn Jacks (PJ301M-12) | 12 |  |  |  | [US source - Erthenvar](https://erthenvar.myshopify.com/collections/accessories/products/3-5mm-inline-jacks) [UK Source - Thonk](https://www.thonk.co.uk/shop/3-5mm-jacks/)| 
 | Stereo jack | 1 |  | 161-3402-E |  | Phone Connectors PHONE 3.5MM STEREO - * ONLY NEED ONE FOR DUBLDECA| 
 
 ### Headers:
