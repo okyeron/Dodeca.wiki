@@ -3,7 +3,7 @@
 | Value | # | Package | Mouser # | Alternate | Note | 
 | ---: | ---: | --- |  --- |  --- |  --- |
 | BAT54S  | 1 | SOT-23 | 512-BAT54S |  | 30V 200mA | 
-| 6N137 | 1 | DIP-8 | 859-6N137 |  |  | 
+| 6N137 | 1 | DIP-8 | 859-6N137 |  | * ONLY NEED ONE FOR DUBLDECA | 
 | TL074 | 3 | SOIC-14 | 595-TL074IDR |  | Op Amp | 
 | MB1S | 1 | SOIC-4 | 512-MB1S |  | Bridge Rectifiers 0.5A | 
 
@@ -39,15 +39,17 @@
 | LM7805 | 1 | TO-220-3 | 512-LM7805CT |  | 1A Pos Vol Reg | 
 | Teensy | 1 |  |  |  |  | 
 | Thonkiconn Jacks (PJ301M-12) | 12 |  |  |  |  | 
-| Stereo jack | 1 |  | 161-3402-E |  | Phone Connectors PHONE 3.5MM STEREO | 
+| Stereo jack | 1 |  | 161-3402-E |  | Phone Connectors PHONE 3.5MM STEREO - * ONLY NEED ONE FOR DUBLDECA| 
 
 ### Headers:
 | Value | # | Package | Mouser # | Alternate | Note | 
 | ---: | ---: | --- |  --- |  --- |  --- |
 | Jumper | 1 |  | 571-3828118 |  |  | 
-| 14 pin SMD header | 1 |  | 538-15-91-0140 |  |  | 
-| 5 pin socket | 1 |  | 855-M20-7820542 |  |  | 
-| 4 pin socket | 1 |  | 855-M20-7820442 |  |  | 
-| 3 pin socket | 1 |  | 855-M20-7820342 |  |  | 
-| 32 pin header | 2 |  | 855-M20-9993245 |  |  | 
-| 7 pin socket | 4 |  | 517-929870-01-07-RA |  |  | 
+| 14-pin SMD header | 1 |  | 538-15-91-0140 |  |  | 
+| 5-pin socket | 1 |  |  |  | * use 16-pin listed below | 
+| 4-pin socket | 1 |  |  |  | * use 16-pin listed below | 
+| 3-pin socket | 1 |  |  |  | * use 16-pin listed below | 
+| 32-pin header | 2 |  | 855-M20-9993245 |  |  | 
+| 7-pin socket | 4 |  | 517-929870-01-07-RA |  |  | 
+| 16-pin socket | 1 |  | 517-929870-01-16-RA |  | Cut this to make 5-pin and 4-pin sockets |
+| 8-pin DIP socket | 1 |  | 474-PRT-07937 |  | Much cheaper from Tayda - part# A-857 | 
