@@ -22,7 +22,6 @@
 | 470pF | 12 | 0805  | 581-0805YA471KAT2A |  | 0805 16V C0G 10%  | 
 | 10nF / 0.01uF | 11 | 0805 | 81-GRM40X103K50D |  | 0805 50volts X7R 10% | 
 | 100nF / 0.1uF | 7 | 0805 | 81-GRM40X104K50L |  | 0805 50volts X7R 10% | 
-| 10uF Electrolytic | 5 | SMD | 80-EXV106M025A9BAA |  | SMD 25V 20% | 
 
 ### Through Hole:
 | Value | # | Package | Mouser # | Alternate | Note | 
@@ -37,8 +36,8 @@
 | Ferrite | 3 | 1210 | 875-MI1210K600R-10 |  | Ferrite Beads 60ohms 100MHz 1.5A Monolithic 1210 SMD | 
 | 1N4148 | 1 | SOD-323-2 | 78-1N4148WS-E3-08 |  | 100 Volt 350mA | 
 | LM7805 | 1 | TO-220-3 | 512-LM7805CT |  | 1A Pos Vol Reg | 
-| Teensy | 1 |  |  |  |  | 
-| Thonkiconn Jacks (PJ301M-12) | 12 |  |  |  |  | 
+| Teensy | 1 |  |  |  | [Oshpark store](https://store.oshpark.com/products/teensy-3-1) | 
+| Thonkiconn Jacks (PJ301M-12) | 12 |  |  |  | [Erthenvar](https://erthenvar.myshopify.com/collections/accessories/products/3-5mm-inline-jacks) | 
 | Stereo jack | 1 |  | 161-3402-E |  | Phone Connectors PHONE 3.5MM STEREO - * ONLY NEED ONE FOR DUBLDECA| 
 
 ### Headers:
@@ -53,3 +52,4 @@
 | 7-pin socket | 4 |  | 517-929870-01-07-RA |  |  | 
 | 16-pin socket | 1 |  | 517-929870-01-16-RA |  | Cut this to make 5-pin and 4-pin sockets |
 | 8-pin DIP socket | 1 |  | 474-PRT-07937 |  | Much cheaper from Tayda - part# A-857 | 
+| 10-pin Euro Power header | 1 |  | 538-87914-1026 |  |  | 
