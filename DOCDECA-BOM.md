@@ -51,5 +51,5 @@
 | 32-pin header | 2 |  | 855-M20-9993245 |  |  | 
 | 7-pin socket | 4 |  | 517-929870-01-07-RA |  |  | 
 | 16-pin socket | 1 |  | 517-929870-01-16-RA |  | Cut this to make 5-pin and 4-pin sockets |
-| 8-pin DIP socket | 1 |  | 474-PRT-07937 |  | Much cheaper from Tayda - part# A-857 | 
+| 8-pin DIP socket | 1 |  | 474-PRT-07937 |  | Much cheaper from [Tayda](https://www.taydaelectronics.com/8-pin-dip-ic-socket-machine-tooled.html) - part# A-857 | 
 | 10-pin Euro Power header | 1 |  | 538-87914-1026 |  |  | 
