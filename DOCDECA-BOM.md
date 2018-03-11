@@ -55,5 +55,6 @@
 | 10-pin Euro Power header | 1 |  | 538-87914-1026 |  |  | 
 
 ### Other:
+| Value | # | Package | Mouser # | Alternate | Note | 
 | ---: | ---: | --- |  --- |  --- |  --- |
-| MIDI to 1/8" stereo cable | | | * see [pin reference](https://github.com/okyeron/Dodeca/wiki/MIDI-cable)| [Source - Malekko](https://malekkoheavyindustry.com/product/malekko-midi-cables/)|
+| MIDI to 1/8" stereo cable | | | | * see [pin reference](https://github.com/okyeron/Dodeca/wiki/MIDI-cable) | [Source - Malekko](https://malekkoheavyindustry.com/product/malekko-midi-cables/) |
