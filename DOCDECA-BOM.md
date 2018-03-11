@@ -53,3 +53,6 @@
 | 16-pin socket | 1 |  | 517-929870-01-16-RA |  | Cut this to make 5-pin and 4-pin sockets |
 | 8-pin DIP socket | 1 |  | 474-PRT-07937 |  | Much cheaper from [Tayda](https://www.taydaelectronics.com/8-pin-dip-ic-socket-machine-tooled.html) - part# A-857 | 
 | 10-pin Euro Power header | 1 |  | 538-87914-1026 |  |  | 
+
+### Other:
+| MIDI to 1/8" stereo cable | | [Source - Malekko](https://malekkoheavyindustry.com/product/malekko-midi-cables/)|
