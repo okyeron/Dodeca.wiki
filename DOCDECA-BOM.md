@@ -28,7 +28,7 @@
 | Value | # | Package | Mouser # | Alternate | Note | 
 | ---: | ---: | --- |  --- |  --- |  --- |
 | 5K trimmer | 3 | 0805 SMD  | 652-3296W-1-502LF | 81-PV36W502C01B00 | Through Hole 3/8" | 
-| 47uF Electrolytic | 3 | Radial | 647-ULD1V470MED1TD |  | Through hole 35V 20% | 
+| 47uF Electrolytic | 3 | Radial | 667-ECA-1VM470I |  | Through hole 35V 20% - GET 5mm diameter | 
 | Red LEDS - flat | 12 | 3mm x 2mm | 604-WP914IDT | 604-WP914EDT (orange) or 604-WP914GDT (green) |  | 
 
 ### Misc:
