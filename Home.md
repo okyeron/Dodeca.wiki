@@ -8,5 +8,5 @@ From one stereo midi jack you can custom configure 12 outputs to suit your needs
 
 Several default configurations are currently available
 * 6hp default DODECA setup 
-* 12hp DBLDECCA configuration for Elektron's Octatrack 
-* 12HP DBLMONO configuration for Elektron's Monomachine
+* 12hp DUBLDECA configuration for Elektron's Octatrack 
+* 12HP DUBLMONO configuration for Elektron's Monomachine
