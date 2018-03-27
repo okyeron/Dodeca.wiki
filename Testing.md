@@ -6,4 +6,4 @@ Before you put the teensy back in, its a good idea to do some basic power bus te
 
 If everything is good, then install the teensy, and you should be ready to go!
 
-Most of the dodeca programs on github have a LED test sequence at startup. Note, the LED on output 2 appears dimmer than the others at low level, because it uses the DC output of the teensy DAC instead of PWM. Its not a build fault.
+Most of the dodeca programs on github have a LED test sequence at startup. Note, the LED on output 2 appears dimmer than the others at low note numbers, because it uses the output of the teensy DAC instead of PWM. Its not a build fault. Send higher note values and it should be brighter.
