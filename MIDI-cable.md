@@ -6,3 +6,5 @@ The stereo MIDI cable is  wired Arturia, Novation style:
 * 5 - Ring 
 
 ![midi pins](http://www.okyeron.com/midi.jpeg)
+
+NOTE - this is the view looking directly at the jack
